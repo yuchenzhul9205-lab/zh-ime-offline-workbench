@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zh-ime-offline-workbench.onrender.com/sitemap.xml
